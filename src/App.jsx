@@ -188,6 +188,16 @@ function App() {
                 github.com/jyoshithaaddanki
               </a>
             </p>
+            <p>
+  💼 LinkedIn:{" "}
+  <a
+    href="https://www.linkedin.com/in/jyoshitha-addanki-918451354/"
+    target="_blank"
+    rel="noreferrer"
+  >
+    linkedin.com/in/jyoshitha-addanki-918451354
+  </a>
+</p>
           </div>
         </section>
       </main>
