@@ -529,3 +529,23 @@ body {
   border-radius: 50%;
   display: block;
 }
+.project-links {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+.project-links a {
+  text-decoration: none;
+  color: #00e5ff;
+  border: 1px solid #00e5ff;
+  padding: 9px 16px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.project-links a:hover {
+  background: #00e5ff;
+  color: #111;
+}

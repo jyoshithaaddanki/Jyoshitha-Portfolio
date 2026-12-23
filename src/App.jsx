@@ -22,36 +22,54 @@ function App() {
       description:
         "A platform designed to create awareness and provide support information for women.",
       tech: "HTML • CSS • JavaScript • MongoDB",
+      github:
+        "https://github.com/jyoshithaaddanki/Women-Support-Awareness-Portal",
+      demo: "",
     },
     {
       title: "Student Placement Dashboard",
       description:
         "A dashboard to manage student profiles, job opportunities and placement activities.",
       tech: "React • JavaScript • CSS",
+      github:
+        "https://github.com/jyoshithaaddanki/Student-Placement-Dashboard",
+      demo: "",
     },
     {
       title: "Task Management API",
       description:
         "An API project to create, manage, update and track daily tasks.",
       tech: "Node.js • Express • MongoDB",
+      github:
+        "https://github.com/jyoshithaaddanki/Task-Management-API",
+      demo: "",
     },
     {
       title: "E-Commerce Storefront",
       description:
         "An online shopping website with product listings and a modern interface.",
       tech: "React • CSS • JavaScript",
+      github:
+        "https://github.com/jyoshithaaddanki/E-Commerce-Storefront",
+      demo: "",
     },
     {
       title: "College Event Portal",
       description:
         "A college event platform to share events and connect students.",
       tech: "HTML • CSS • JavaScript",
+      github:
+        "https://github.com/jyoshithaaddanki/College-Event-Portal",
+      demo: "",
     },
     {
       title: "Expense Tracker",
       description:
         "A simple application to record and manage income and expenses.",
       tech: "React • JavaScript • CSS",
+      github:
+        "https://github.com/jyoshithaaddanki/Expense-Tracker",
+      demo: "",
     },
   ];
 
@@ -82,8 +100,11 @@ function App() {
 
       {/* Home */}
       <section className="hero section" id="home">
+
         <div className="hero-content">
-          <p className="welcome">WELCOME TO MY PORTFOLIO</p>
+          <p className="welcome">
+            WELCOME TO MY PORTFOLIO
+          </p>
 
           <h1>
             Hi, I'm <span>Jyoshitha</span>
@@ -114,7 +135,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              GitHub
+              GitHub ↗
             </a>
 
             <a
@@ -122,24 +143,27 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn
+              LinkedIn ↗
             </a>
           </div>
         </div>
-<div className="profile-container">
-  <div className="profile-glow">
-    <img
-      src="https://cdn.photo2url.com/uploads/2026/12/84b9f945-b6db-450e-8fa4-7ccb5de19379.jpg"
-      alt="Jyoshitha Profile"
-      className="profile-image"
-    />
-  </div>
-</div>
+
+        <div className="profile-container">
+          <div className="profile-glow">
+            <img
+              src="https://cdn.photo2url.com/uploads/2026/12/84b9f945-b6db-450e-8fa4-7ccb5de19379.jpg"
+              alt="Jyoshitha Profile"
+              className="profile-image"
+            />
+          </div>
+        </div>
+
       </section>
 
       {/* About */}
       <section className="section about" id="about">
         <p className="section-label">GET TO KNOW ME</p>
+
         <h2 className="section-title">
           About <span>Me</span>
         </h2>
@@ -169,6 +193,7 @@ function App() {
       {/* Skills */}
       <section className="section skills" id="skills">
         <p className="section-label">WHAT I KNOW</p>
+
         <h2 className="section-title">
           My <span>Skills</span>
         </h2>
@@ -186,6 +211,7 @@ function App() {
       {/* Projects */}
       <section className="section projects" id="projects">
         <p className="section-label">MY RECENT WORK</p>
+
         <h2 className="section-title">
           My <span>Projects</span>
         </h2>
@@ -193,6 +219,7 @@ function App() {
         <div className="projects-grid">
           {projects.map((project, index) => (
             <div className="project-card" key={index}>
+
               <div className="project-number">
                 0{index + 1}
               </div>
@@ -204,6 +231,27 @@ function App() {
               <div className="tech-stack">
                 {project.tech}
               </div>
+
+              <div className="project-links">
+                <a
+                  href={project.github}
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  GitHub ↗
+                </a>
+
+                {project.demo && (
+                  <a
+                    href={project.demo}
+                    target="_blank"
+                    rel="noreferrer"
+                  >
+                    Live Demo ↗
+                  </a>
+                )}
+              </div>
+
             </div>
           ))}
         </div>
@@ -238,7 +286,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              GitHub
+              GitHub ↗
             </a>
 
             <a
@@ -246,7 +294,7 @@ function App() {
               target="_blank"
               rel="noreferrer"
             >
-              LinkedIn
+              LinkedIn ↗
             </a>
           </div>
         </div>
