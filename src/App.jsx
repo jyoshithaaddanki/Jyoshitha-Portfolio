@@ -22,61 +22,48 @@ function App() {
       description:
         "A platform designed to create awareness and provide support information for women.",
       tech: "HTML • CSS • JavaScript • MongoDB",
-      github:
-        "https://github.com/jyoshithaaddanki/Women-Support-Awareness-Portal",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/Women-Support-Awareness-Portal",
     },
     {
       title: "Student Placement Dashboard",
       description:
         "A dashboard to manage student profiles, job opportunities and placement activities.",
       tech: "React • JavaScript • CSS",
-      github:
-        "https://github.com/jyoshithaaddanki/Student-Placement-Dashboard",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/Student-Placement-Dashboard",
     },
     {
       title: "Task Management API",
       description:
         "An API project to create, manage, update and track daily tasks.",
       tech: "Node.js • Express • MongoDB",
-      github:
-        "https://github.com/jyoshithaaddanki/Task-Management-API",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/Task-Management-API",
     },
     {
       title: "E-Commerce Storefront",
       description:
         "An online shopping website with product listings and a modern interface.",
       tech: "React • CSS • JavaScript",
-      github:
-        "https://github.com/jyoshithaaddanki/E-Commerce-Storefront",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/E-Commerce-Storefront",
     },
     {
       title: "College Event Portal",
       description:
         "A college event platform to share events and connect students.",
       tech: "HTML • CSS • JavaScript",
-      github:
-        "https://github.com/jyoshithaaddanki/College-Event-Portal",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/College-Event-Portal",
     },
     {
       title: "Expense Tracker",
       description:
         "A simple application to record and manage income and expenses.",
       tech: "React • JavaScript • CSS",
-      github:
-        "https://github.com/jyoshithaaddanki/Expense-Tracker",
-      demo: "",
+      github: "https://github.com/jyoshithaaddanki/Expense-Tracker",
     },
   ];
 
   return (
     <div className={darkMode ? "app dark" : "app light"}>
 
-      {/* Navbar */}
       <nav className="navbar">
         <a href="#home" className="logo">
           Jyoshitha<span>.</span>
@@ -100,11 +87,8 @@ function App() {
 
       {/* Home */}
       <section className="hero section" id="home">
-
         <div className="hero-content">
-          <p className="welcome">
-            WELCOME TO MY PORTFOLIO
-          </p>
+          <p className="welcome">WELCOME TO MY PORTFOLIO</p>
 
           <h1>
             Hi, I'm <span>Jyoshitha</span>
@@ -126,6 +110,15 @@ function App() {
 
             <a href="#contact" className="secondary-btn">
               Contact Me
+            </a>
+
+            <a
+              href="/resume.pdf"
+              target="_blank"
+              rel="noreferrer"
+              className="secondary-btn"
+            >
+              Resume ↗
             </a>
           </div>
 
@@ -157,7 +150,6 @@ function App() {
             />
           </div>
         </div>
-
       </section>
 
       {/* About */}
@@ -219,7 +211,6 @@ function App() {
         <div className="projects-grid">
           {projects.map((project, index) => (
             <div className="project-card" key={index}>
-
               <div className="project-number">
                 0{index + 1}
               </div>
@@ -240,18 +231,7 @@ function App() {
                 >
                   GitHub ↗
                 </a>
-
-                {project.demo && (
-                  <a
-                    href={project.demo}
-                    target="_blank"
-                    rel="noreferrer"
-                  >
-                    Live Demo ↗
-                  </a>
-                )}
               </div>
-
             </div>
           ))}
         </div>
@@ -302,9 +282,7 @@ function App() {
 
       {/* Footer */}
       <footer className="footer">
-        <p>
-          © 2026 Jyoshitha. Made with ❤️ and Code.
-        </p>
+        <p>© 2026 Jyoshitha. Made with ❤️ and Code.</p>
       </footer>
 
     </div>
