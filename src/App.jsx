@@ -110,7 +110,7 @@ function App() {
           <div className="profile-container">
   <div className="profile-glow">
     <img
-      src="https://res.cloudinary.com/dtz0urit6/image/upload/q_auto:best,f_jpg/cloudinary-tools-uploads/yt3rmrum4oar7wj1u6od"
+      https://cdn.photo2url.com/uploads/2026/12/84b9f945-b6db-450e-8fa4-7ccb5de19379.jpg
       alt="Jyoshitha Profile"
       className="profile-photo"
     />
