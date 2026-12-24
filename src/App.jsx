@@ -1,4 +1,4 @@
-```jsx
+﻿
 import { useState } from "react";
 import "./App.css";
 
@@ -126,7 +126,10 @@ function App() {
         </div>
 
         <div className="profile-image">
-          <img src="/images/profile.jpg" alt="Jyoshitha profile" />
+          <img
+            src="https://cdn.photo2url.com/uploads/2026/12/d8fbbb69-9393-4b3a-8e50-6ac8f292872e.jpg"
+            alt="Jyoshitha"
+          />
         </div>
       </section>
 
@@ -226,7 +229,10 @@ function App() {
             new opportunities.
           </p>
 
-          <a href="mailto:jyoshithaaddanki@gmail.com" className="primary-btn">
+          <a
+            href="mailto:jyoshithaaddanki@gmail.com"
+            className="primary-btn"
+          >
             Email Me ↗
           </a>
         </div>
@@ -241,4 +247,3 @@ function App() {
 }
 
 export default App;
-```
